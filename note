@@ -1,0 +1,5 @@
+# Terminal 1: API
+.\.venv\Scripts\python backend\app.py
+
+# Terminal 2: dashboard
+.\.venv\Scripts\python -m streamlit run frontend\ui.py --server.port 8502
